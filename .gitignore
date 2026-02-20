@@ -1,0 +1,74 @@
+# Compiled class files
+*.class
+
+# Package Files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+pom.xml.bak
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IDEs
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.swo
+*~
+.classpath
+.project
+.c9/
+*.launch
+.settings/
+
+# Gradle
+.gradle/
+build/
+.gradle
+
+# SonarQube
+.scannerwork/
+
+# Docker
+.container_id
+.docker_compose.yml
+
+# Database
+*.h2.db
+*.h2.mv.db
+
+# Logs
+*.log
+logs/
+
+# Node (if using Node.js tools)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Temporary files
+.tmp/
+temp/
