@@ -57,6 +57,4 @@ public class Payment {
     }
 }
 
-enum PaymentStatus {
-    INITIATED, PROCESSING, SUCCESS, FAILED, REFUNDED
-}
+

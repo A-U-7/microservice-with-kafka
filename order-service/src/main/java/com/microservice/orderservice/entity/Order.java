@@ -54,6 +54,3 @@ public class Order {
     }
 }
 
-enum OrderStatus {
-    PENDING, CONFIRMED, PROCESSING, SHIPPED, DELIVERED, CANCELLED
-}
